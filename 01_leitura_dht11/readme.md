@@ -19,10 +19,9 @@ Este repositório contém o desenvolvimento de um sistema de monitoramento ambie
 
 ## 📁 Estrutura do Repositório
 
-O projeto foi estruturado para permitir a escalabilidade e futura integração com ecossistemas de dados:
+O projeto foi estruturado para permitir a escalabilidade e futura integração com ecossistemas de dados como [thinger.IO](https://thinger.io/):
 
 *   **`/dht11`**: Contém o código-fonte do firmware (projeto PlatformIO).
-*   **`/scripts_python` (Em breve)**: Pasta reservada para a integração com scripts Python para persistência em Banco de Dados e dashboards.
 
 ## 💻 Simulação Interativa
 

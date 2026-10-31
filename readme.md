@@ -1,4 +1,4 @@
-# 🌡️ Estudos IoT
+# 🌐 Estudos IoT
 
 Projetos envolvendo sistemas embarcados, automação física e integração com software.
 
